@@ -1,0 +1,16 @@
+# Core Deep Learning & Vision
+ultralytics>=8.3.0
+torch>=2.2.0
+torchvision>=0.17.0
+opencv-python>=4.9.0
+Pillow>=10.0.0
+numpy>=1.26.0
+PyYAML>=6.0.1
+
+# Data Handling & Visualization
+pandas>=2.2.0
+matplotlib>=3.8.0
+
+# Automated QC Dashboard & PDF Reporting
+streamlit>=1.35.0
+fpdf2>=2.7.9
