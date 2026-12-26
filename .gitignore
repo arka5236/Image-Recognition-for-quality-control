@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Raw & Processed Datasets (too large for Git)
+data/
+
+# YOLO Training Runs & Downloaded Base Weights
+runs/
+yolov8*.pt
+yolo11*.pt
+# Keep your trained best.pt in models/
+!models/best.pt
+
+# Generated Reports & Local SQLite Logs
+reports/*.db
+reports/*.pdf
+reports/*.csv
+
+# Jupyter & Colab Notebooks Checkpoints
+.ipynb_checkpoints/
+
+# Environment Variables & Secrets
+.env
+.streamlit/secrets.toml
+
+# IDE & OS Files
+.vscode/
+.DS_Store
+Thumbs.db
