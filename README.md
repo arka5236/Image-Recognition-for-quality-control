@@ -18,3 +18,6 @@ python src/train.py
 
 # 4. Launch the QC Dashboard
 streamlit run app.py
+
+## Dataset link 
+https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database?resource=download
